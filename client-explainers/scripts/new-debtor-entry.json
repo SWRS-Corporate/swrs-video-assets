@@ -1,0 +1,122 @@
+{
+  "title": "Placing Accounts with SWRS: What's New and Why It Matters",
+  "scenes": [
+    {
+      "id": "01_hook",
+      "kicker": "New Debtor Entry",
+      "heading": "Better placements start with better information",
+      "bullets": [
+        "Six enhanced placement templates",
+        "Practice forms that check every row",
+        "Secure upload and update tools in the portal"
+      ],
+      "narration": "Every account you place with Southwest Recovery Services starts with the information you send us. We have rebuilt how that information comes in, so nothing you send gets left behind. Here is what changed, and why it matters to your recovery."
+    },
+    {
+      "id": "02_templates",
+      "kicker": "Step one",
+      "heading": "Six enhanced templates, one for each industry",
+      "bullets": [
+        "Medical",
+        "Commercial",
+        "Rental",
+        "Consumer",
+        "Nursing home and senior living",
+        "Trucking and transportation"
+      ],
+      "narration": "There are now six enhanced placement templates. Medical, commercial, rental, consumer, nursing home and senior living, and trucking and transportation. Each one carries the columns that industry needs. Download yours from Download File Templates in the left sidebar of the portal. If you have an older S W R S spreadsheet, please switch to the new template, so your file does not need to be reformatted by hand."
+    },
+    {
+      "id": "03_why_fields",
+      "kicker": "Why more columns",
+      "heading": "The first call is often the only window",
+      "bullets": [
+        "Every phone and email is another way to reach the debtor",
+        "Date of birth keeps minors from ever being contacted",
+        "Date of first delinquency supports accurate credit reporting",
+        "Insurance and visit details answer disputes on the first call"
+      ],
+      "narration": "Why more columns? Because the first call is often the only window we get. Every phone number and email address you include is one more way to reach the person who owes. Date of birth lets us screen out minors, who are never contacted. The date of first delinquency supports accurate credit reporting. And for medical accounts, insurance, visit and provider details let our collectors answer questions on the very first call, instead of waiting to request records."
+    },
+    {
+      "id": "04_colors",
+      "kicker": "How to fill it in",
+      "heading": "Red, yellow, green: the template tells you what matters",
+      "bullets": [
+        "Red: required",
+        "Yellow: strongly wanted",
+        "Green: optional, but send it if you have it",
+        "One row per debtor. Never add, remove or reorder columns"
+      ],
+      "narration": "The template tells you what matters. Red headers are required. Yellow headers are strongly wanted. Green headers are optional, but if you have the information, please send it. The more you send, the faster we can work and report each account. Use one row per debtor, and do not add, remove, or reorder the columns. Leave a column empty if you do not have it."
+    },
+    {
+      "id": "05_practice",
+      "kicker": "New to placing with us?",
+      "heading": "Practice first. Problem cells turn red.",
+      "bullets": [
+        "Paste rows straight from Excel into the practice grid",
+        "Names, dates, balances and phone numbers are checked as you type",
+        "Nothing in the practice forms is saved or sent",
+        "Practice forms for all six account types"
+      ],
+      "narration": "New to placing with us? Practice first. Our practice grid lets you paste rows straight from Excel. It checks names, dates, balances, and phone numbers the same way our system does, and any problem cell turns red. Nothing you enter in the practice forms is saved or sent. When your rows pass, fill in the template the same way and upload it."
+    },
+    {
+      "id": "06_upload",
+      "kicker": "Step two",
+      "heading": "Upload New Debtors: secure, and no more email",
+      "bullets": [
+        "Describe your file, for example: May placements, 42 accounts",
+        "Choose your completed template. Several files at once is fine",
+        "Click Send File and wait for the success message",
+        "Our team is notified automatically"
+      ],
+      "narration": "To place the accounts, click Upload New Debtors in the portal. Give the file a clear description, like May placements, forty two accounts. Choose your completed template, then click Send File, and wait for the success message. Our team is notified automatically, so there is no need to email the file or call to confirm."
+    },
+    {
+      "id": "07_update",
+      "kicker": "Already placed?",
+      "heading": "Update Current Debtors goes straight to your rep",
+      "bullets": [
+        "Search by account number or last name",
+        "Describe what changed",
+        "Attach a signed agreement or corrected invoice",
+        "Routes directly to your representative"
+      ],
+      "narration": "For an account you have already placed, use Update Current Debtors. Start typing the account number or last name, and the portal suggests matching accounts. Describe what changed, attach a supporting document such as a signed agreement or corrected invoice, and the update goes straight to your representative."
+    },
+    {
+      "id": "07b_trust",
+      "kicker": "Why the extra columns matter",
+      "heading": "Your details become a notice your customer trusts",
+      "bullets": [],
+      "mock": "email_custom",
+      "caption": "Sample notice. Highlighted details come straight from the placement template.",
+      "narration": "Here is why those extra columns matter to your customers. The details you send become part of the notices they receive. Instead of a bare balance, your customer sees the visit date, the location, the visit number, and what has already been paid. People pay what they recognize. Those details let your customer confirm the balance is real and is theirs, which builds trust and cuts down on disputes. Sensitive details, such as diagnosis codes, are never placed in a notice."
+    },
+    {
+      "id": "08_engine",
+      "kicker": "Why we made these changes",
+      "heading": "Complete data powers the liquidation engine",
+      "bullets": [
+        "Complete placement data",
+        "Upfront screening and enrichment",
+        "The right contact, letter and channel",
+        "Faster recovery and clearer reporting back to you"
+      ],
+      "narration": "Why did we make these changes? We call our collection process the liquidation engine. It runs on complete data. When your file arrives complete, every account is screened up front, enriched, and matched to the right contact, the right letter, and the right channel from day one. That means faster recovery, fewer delays, and clearer reporting back to you. Complete information in means more dollars back."
+    },
+    {
+      "id": "09_close",
+      "kicker": "We're here to help",
+      "heading": "Questions about your placement?",
+      "bullets": [
+        "866-837-3065",
+        "info@swrecovery.com",
+        "Monday to Friday, 8 AM to 5 PM Central"
+      ],
+      "narration": "Still need help? Call eight, six, six. Eight, three, seven. Three, zero, six, five. Or email info at S W recovery dot com. We're here Monday through Friday, eight A M to five P M Central."
+    }
+  ]
+}

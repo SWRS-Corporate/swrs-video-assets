@@ -1,0 +1,76 @@
+{
+  "title": "How We Build Your Custom Notifications",
+  "scenes": [
+    {
+      "id": "01_intro",
+      "kicker": "Custom notifications",
+      "heading": "From your placement file to a notice your customer trusts",
+      "bullets": [],
+      "mock": "flow",
+      "caption": "Four steps, built for your accounts",
+      "narration": "This short video shows how Southwest Recovery Services turns the information in your placement file into custom notifications that your customers receive. It happens in four steps."
+    },
+    {
+      "id": "02_field",
+      "kicker": "Step one",
+      "heading": "It starts with the columns you fill in",
+      "bullets": ["Date of service or invoice date", "Location, provider or property", "Invoice, visit or PO numbers", "Payments already made", "A blank column cannot appear in a notice"],
+      "narration": "Step one. It starts with your placement template. Every column you fill in, such as the date of service, the location, the invoice or visit number, and the payments already made, travels with the account. A blank column cannot appear in a notice, so please send everything you have."
+    },
+    {
+      "id": "03_map",
+      "kicker": "Step two",
+      "heading": "Every column gets its own named home",
+      "bullets": ["Each column maps to its own named custom field", "One column per field, never two in one", "We read back sample accounts to confirm every value landed", "Your mapping is saved and reused on every placement"],
+      "narration": "Step two. When your file is loaded, every column is mapped to its own named custom field in our system. One column goes to one field, never two in one, so nothing overwrites anything else. After the first load, we read back sample accounts to confirm every value landed where it belongs. Your mapping is then saved and reused on every placement you send."
+    },
+    {
+      "id": "04_template",
+      "kicker": "Step three",
+      "heading": "We build your notice in Impala",
+      "bullets": [],
+      "mock": "editor",
+      "caption": "Standard merge fields plus custom fields from your file",
+      "narration": "Step three. We build the notice in Impala, our notification system. Standard merge fields, like the customer's name, your company name, and the balance, fill in automatically. Then we add your custom fields, so each notice can name the visit date, the location, the invoice number, or whatever your customers know the balance by."
+    },
+    {
+      "id": "05_test",
+      "kicker": "Step four",
+      "heading": "Every notice is tested before it goes live",
+      "bullets": ["Previewed against a sample account first", "Every field must fill in: no blanks, no leftover tags", "Required disclosures, including state notices, stay in every notice", "Diagnosis codes are never placed in a notice"],
+      "narration": "Step four. Before a notice goes live, we preview it against a sample account. Every field has to fill in, with no blanks and no leftover tags. The required disclosures, including state specific notices, stay in every message. And sensitive details, such as diagnosis codes, are never placed in a notice."
+    },
+    {
+      "id": "06_before",
+      "kicker": "The difference",
+      "heading": "Without the details",
+      "bullets": [],
+      "mock": "email_generic",
+      "caption": "Sample notice built from the required columns only",
+      "narration": "Here is the difference. Without the extra details, a notice can only say that there is an unpaid balance. Your customer has to guess what it is for, and a guess often turns into a dispute, or no response at all."
+    },
+    {
+      "id": "07_after",
+      "kicker": "The difference",
+      "heading": "With the details",
+      "bullets": [],
+      "mock": "email_custom",
+      "caption": "The same notice with your custom fields filled in",
+      "narration": "With the details, the same notice names the visit, the place, the visit number, and what was already paid. Your customer can confirm it at a glance. A balance they recognize is a balance they trust, and a balance they trust is far more likely to be paid."
+    },
+    {
+      "id": "08_engine",
+      "kicker": "The liquidation engine",
+      "heading": "More details in. More trust out.",
+      "bullets": ["Complete placement data", "Screening and enrichment", "Custom notifications built for your accounts", "Ask your rep to add the details your customers ask about"],
+      "narration": "This is the liquidation engine at work. Complete data in your placement file powers screening, enrichment, and now custom notifications built for your accounts. If there is a detail your customers always ask about, tell your representative, and we can add it to your template and to your notices."
+    },
+    {
+      "id": "09_close",
+      "kicker": "We're here to help",
+      "heading": "Questions about your notifications?",
+      "bullets": ["866-837-3065", "info@swrecovery.com", "Monday to Friday, 8 AM to 5 PM Central"],
+      "narration": "Still need help? Call eight, six, six. Eight, three, seven. Three, zero, six, five. Or email info at S W recovery dot com. We're here Monday through Friday, eight A M to five P M Central."
+    }
+  ]
+}

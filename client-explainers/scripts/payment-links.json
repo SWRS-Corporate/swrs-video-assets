@@ -1,0 +1,97 @@
+{
+  "title": "Payment Links and One-Tap Requests",
+  "scenes": [
+    {
+      "id": "01_intro",
+      "kicker": "Payment links and one-tap requests",
+      "heading": "Every notice gives your customer a way to finish it",
+      "bullets": [
+        "A secure payment link built for that account",
+        "A branded page for your company",
+        "One-tap buttons: I already paid, Send me my bill",
+        "Proprietary tools, included at no charge"
+      ],
+      "narration": "Every notice Southwest Recovery Services sends carries more than a balance. It carries a secure payment link built for that exact account, a page branded for your company, and one tap buttons that let your customer tell us they already paid you, or ask for their bill. These are proprietary tools we built in house, and they come at no charge to you. Here is how each one works."
+    },
+    {
+      "id": "02_paylink",
+      "kicker": "The payment link",
+      "heading": "One tap to their own account",
+      "bullets": [],
+      "img": "img/email_buttons.png",
+      "caption": "Sample notice: the pay button and the request buttons sit in the email itself",
+      "narration": "First, the payment link. Each link is built from the customer's own S W R S account number, so it opens our secure payment portal straight to their account. There is nothing to look up and no account to create. Your customer can pay in full, or set up a payment plan on their own schedule. We send the same link by email and, where allowed, by text message, so it is always one tap away."
+    },
+    {
+      "id": "03_options",
+      "kicker": "Your branded page",
+      "heading": "A page that answers questions before they become disputes",
+      "bullets": [],
+      "img": "img/options_top.png",
+      "caption": "Sample: each client gets a page in its own colors, with the account number filled in",
+      "narration": "Second, your branded page. Every notice links to a page in your company's colors, with the customer's account number already filled in. It answers the questions customers actually ask, in plain language, written from your own terms. From the top of the page they can pay online, tell us what they need, or call."
+    },
+    {
+      "id": "04_paid_button",
+      "kicker": "One-tap request",
+      "heading": "\"I already paid you\" takes one tap",
+      "bullets": [],
+      "img": "img/options_paid.png",
+      "caption": "Sample: the request form opens with the account and last name already filled in",
+      "narration": "Third, the one tap requests. When a customer taps I already paid, the form opens with their account number and last name already filled in. They confirm and send. Sending a request never changes the balance, and nothing is decided until you confirm it."
+    },
+    {
+      "id": "05_paid_loop",
+      "kicker": "Behind the button",
+      "heading": "\"I already paid\" becomes a direct payment check",
+      "bullets": [],
+      "mock": "loop_paid",
+      "caption": "Every step is recorded on the account",
+      "narration": "Here is what happens behind that button. The request is posted to the account automatically, and you get an email asking you to confirm the direct payment. You confirm it with Report A Direct Payment in the client portal, and we update the account. Your customer is never chased for money they already paid you, and your records and ours stay in step."
+    },
+    {
+      "id": "06_bill_loop",
+      "kicker": "Behind the button",
+      "heading": "\"Send me my bill\" becomes a statement request",
+      "bullets": [],
+      "mock": "loop_bill",
+      "caption": "From the customer's tap to the document in their inbox",
+      "narration": "When a customer taps Send me my bill, an automatic request goes straight to you by email, tied to that account. You upload the statement through the client portal. It is filed in that customer's document vault and emailed to your customer automatically. The question is answered with your own document, usually without a single phone call."
+    },
+    {
+      "id": "07_why",
+      "kicker": "State of the art, at no charge",
+      "heading": "Proprietary tools that keep money moving into your account",
+      "bullets": [
+        "Built in house by Southwest Recovery Services",
+        "Included at no charge to you",
+        "Payments and requests one tap away, day or night",
+        "Every request logged on the account"
+      ],
+      "narration": "This is state of the art collection technology, and it is proprietary to Southwest Recovery Services. We built these tools ourselves, and we include them at no charge, because they keep the liquidation engine running. Customers pay when the next step is one tap. Disputes are answered with your own documents. Payments made directly to you are caught instead of chased. And every request is logged on the account. The result is simple: more money deposited into your company's bank account."
+    },
+    {
+      "id": "08_ask",
+      "kicker": "What we need from you",
+      "heading": "Close the loop and the engine keeps moving",
+      "bullets": [
+        "Answer direct payment checks with Report A Direct Payment",
+        "Upload statements through the client portal, not email",
+        "Send customer emails and phones in your placement file",
+        "Tell your rep what your customers ask about most"
+      ],
+      "narration": "To keep it moving, we need three things from you. Answer direct payment checks with Report A Direct Payment in the portal. Upload requested statements through the portal, not by email, so they are filed and sent automatically. And include email addresses and phone numbers in your placement file, because a link can only reach a customer we can contact. This is the liquidation engine at work."
+    },
+    {
+      "id": "09_close",
+      "kicker": "We're here to help",
+      "heading": "Questions about payment links or requests?",
+      "bullets": [
+        "866-837-3065",
+        "info@swrecovery.com",
+        "Monday to Friday, 8 AM to 5 PM Central"
+      ],
+      "narration": "Still need help? Call eight, six, six. Eight, three, seven. Three, zero, six, five. Or email info at S W recovery dot com. We're here Monday through Friday, eight A M to five P M Central."
+    }
+  ]
+}
